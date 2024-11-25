@@ -35,9 +35,9 @@ corresponde a:
 
 ![image](https://github.com/user-attachments/assets/11ab88be-002f-41dc-86a6-0af40c091b56)
 
-![image](https://github.com/user-attachments/assets/ef91dfc2-52ba-4081-9a08-d6c879137be6)
-
-![image](https://github.com/user-attachments/assets/a53decaa-102a-4ce7-9234-9562c5376af3)
+```scala
+val i1: Double = integracion(x => -Math.pow(x, 2) + 8 * x - 12, 3, 5)
+```
 
 
 ![image](https://github.com/user-attachments/assets/b4ee5d38-a4a7-4a17-9967-96de18942cc8)
