@@ -92,6 +92,55 @@ corresponde a:
 
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
+![image](https://github.com/user-attachments/assets/dab66af2-578a-4d2a-87be-989a8a0f1782)
+
+**Resultado**
+
+**Error de aproximación en la integral 1**
+
+![image](https://github.com/user-attachments/assets/c6639052-9bf8-4b0e-9724-f513e3712a7a)
+
+![image](https://github.com/user-attachments/assets/8f6169b8-532a-4b79-be7a-b5535507905d)
+
+**Error de aproximación en la integral 2**
+
+![image](https://github.com/user-attachments/assets/5d15060a-35b8-4a6b-97d6-cb95a27d891e)
+
+![image](https://github.com/user-attachments/assets/72e6038a-9e4b-4b6b-9ce4-8a10bb67fa3a)
+
+**Error de aproximación en la integral 3**
+
+![image](https://github.com/user-attachments/assets/a81acb4d-23ec-411e-9dd5-62d99754d7df)
+
+![image](https://github.com/user-attachments/assets/327af5e3-31f9-4cde-a462-da228fefab1e)
+
+**Error de aproximación en la integral 4**
+
+![image](https://github.com/user-attachments/assets/85d7aba5-a35e-4c22-869b-3c28752853d9)
+
+![image](https://github.com/user-attachments/assets/a00e6e50-f029-4b1b-b258-677688242b37)
+
+**Error de aproximación en la integral 5**
+
+![image](https://github.com/user-attachments/assets/b915db55-59e7-4541-8101-602119138266)
+
+![image](https://github.com/user-attachments/assets/4871dd48-55ad-4ab6-8cc9-a151bb6648d7)
+
+**Error de aproximación en la integral 6**
+
+![image](https://github.com/user-attachments/assets/02124f6f-a893-4910-8d49-9fb061165599)
+
+![image](https://github.com/user-attachments/assets/2176a4bc-cc4c-4e1e-9c58-683fc87868dd)
+
+**Error de aproximación en la integral 7**
+
+![image](https://github.com/user-attachments/assets/d87bcc62-11ce-4687-bffc-f23ae582dcdd)
+
+![image](https://github.com/user-attachments/assets/371cbe61-f9ae-40dd-97fe-1a5b6abd003c)
+
+
+
+
  
 
 
