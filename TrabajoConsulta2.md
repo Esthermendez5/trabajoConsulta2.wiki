@@ -29,6 +29,69 @@ corresponde a:
 
 ![image](https://github.com/user-attachments/assets/fe567aed-69c3-4e3d-ad47-c5cdc1fdc610)
 
+***
+
+### 2. Aproxima el valor de las siguientes integrales definidas usando la función integración creada en el paso 1
+
+![image](https://github.com/user-attachments/assets/11ab88be-002f-41dc-86a6-0af40c091b56)
+
+![image](https://github.com/user-attachments/assets/ef91dfc2-52ba-4081-9a08-d6c879137be6)
+
+![image](https://github.com/user-attachments/assets/a53decaa-102a-4ce7-9234-9562c5376af3)
+
+
+![image](https://github.com/user-attachments/assets/b4ee5d38-a4a7-4a17-9967-96de18942cc8)
+
+![image](https://github.com/user-attachments/assets/f609a2c8-d8bf-43d1-83b7-a8dd5199b5aa)
+
+![image](https://github.com/user-attachments/assets/f3dfcf50-330b-484a-a5a3-273a8826a616)
+
+
+![image](https://github.com/user-attachments/assets/18451b6a-9528-48ce-9e3d-a1c971676fa5)
+
+![image](https://github.com/user-attachments/assets/dd7c0d17-68dd-40d6-947d-89fef117aff5)
+
+![image](https://github.com/user-attachments/assets/2b5ecc3b-a40e-4371-9c8c-30024f2b0877)
+
+
+![image](https://github.com/user-attachments/assets/08fc041c-b0ee-4808-ae48-5aa084bbc156)
+
+![image](https://github.com/user-attachments/assets/ea673ca6-8fd6-4fc2-86c6-2760d3b31dc0)
+
+![image](https://github.com/user-attachments/assets/ec60f534-4904-47d8-a433-8b6e436952f4)
+
+
+![image](https://github.com/user-attachments/assets/6cb32ce6-9c50-46a2-adc9-dd50ba79a751)
+
+![image](https://github.com/user-attachments/assets/a90af057-29ba-4c45-8f68-4b001d463b23)
+
+![image](https://github.com/user-attachments/assets/f47b33df-0e1c-4c37-be2e-25e80f1a3b42)
+
+
+![image](https://github.com/user-attachments/assets/51258d28-6c50-476f-ab8f-bf7ad87d53c3)
+
+![image](https://github.com/user-attachments/assets/b9f94a98-958b-4dbc-ac1e-fe9395bf7caf)
+
+![image](https://github.com/user-attachments/assets/98303214-50b6-4c32-aec3-3736d1d1e1e3)
+
+
+![image](https://github.com/user-attachments/assets/ee8b5385-c542-44e6-a49b-1f13d5bc1fa4)
+
+![image](https://github.com/user-attachments/assets/c3ebbd87-59e7-47d8-9732-5ea5586eb16d)
+
+![image](https://github.com/user-attachments/assets/543cccdb-e04d-4481-8390-050b1f34bb62)
+
+
+
+
+
+***
+
+### 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
+![image](https://github.com/user-attachments/assets/b2d47fc7-e1e0-4c81-8a02-660cd76336f6)
+
+Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+
  
 
 
