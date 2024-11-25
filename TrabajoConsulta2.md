@@ -27,7 +27,16 @@ corresponde a:
 
 **`La función recibe una función f y dos reales a y b`**
 
-![image](https://github.com/user-attachments/assets/fe567aed-69c3-4e3d-ad47-c5cdc1fdc610)
+```scala
+
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  val x: Double = (a + b) / 2 // Punto medio
+  val f1: Double = a
+  val f2: Double = b
+  (((b - a) / 2) / 3) * (f(f1) + 4 * f(x) + f(f2)) // Fórmula de Simpson 1/3
+}
+
+```
 
 ***
 
@@ -37,51 +46,62 @@ corresponde a:
 
 ```scala
 val i1: Double = integracion(x => -Math.pow(x, 2) + 8 * x - 12, 3, 5)
+
+i1: Double = 7.333333333333333
 ```
 
 
 ![image](https://github.com/user-attachments/assets/b4ee5d38-a4a7-4a17-9967-96de18942cc8)
 
-![image](https://github.com/user-attachments/assets/f609a2c8-d8bf-43d1-83b7-a8dd5199b5aa)
+```scala
+val i2: Double = integracion(x => 3 * Math.pow(x, 2), 0, 2)
 
-![image](https://github.com/user-attachments/assets/f3dfcf50-330b-484a-a5a3-273a8826a616)
+i2: Double = 8.0
+```
+
 
 
 ![image](https://github.com/user-attachments/assets/18451b6a-9528-48ce-9e3d-a1c971676fa5)
 
-![image](https://github.com/user-attachments/assets/dd7c0d17-68dd-40d6-947d-89fef117aff5)
+```scala
+val i3: Double = integracion(x => x + 2 * Math.pow(x, 2) - Math.pow(x, 3) + 5 * Math.pow(x, 4), -1, 1)
 
-![image](https://github.com/user-attachments/assets/2b5ecc3b-a40e-4371-9c8c-30024f2b0877)
-
+i3: Double = 4.666666666666666
+```
 
 ![image](https://github.com/user-attachments/assets/08fc041c-b0ee-4808-ae48-5aa084bbc156)
 
-![image](https://github.com/user-attachments/assets/ea673ca6-8fd6-4fc2-86c6-2760d3b31dc0)
+```scala
+val i4: Double = integracion(x => (2 * x + 1) / (Math.pow(x, 2) + x), 1, 2)
 
-![image](https://github.com/user-attachments/assets/ec60f534-4904-47d8-a433-8b6e436952f4)
+i4: Double = 1.0999999999999999
+```
 
 
 ![image](https://github.com/user-attachments/assets/6cb32ce6-9c50-46a2-adc9-dd50ba79a751)
 
-![image](https://github.com/user-attachments/assets/a90af057-29ba-4c45-8f68-4b001d463b23)
+```scala
+val i5: Double = integracion(x => Math.exp(x), 0, 1)
 
-![image](https://github.com/user-attachments/assets/f47b33df-0e1c-4c37-be2e-25e80f1a3b42)
-
+i5: Double = 1.7188611518765928
+```
 
 ![image](https://github.com/user-attachments/assets/51258d28-6c50-476f-ab8f-bf7ad87d53c3)
 
-![image](https://github.com/user-attachments/assets/b9f94a98-958b-4dbc-ac1e-fe9395bf7caf)
+```scala
+val i6: Double = integracion(x => 1 / Math.sqrt(x - 1), 2, 3)
 
-![image](https://github.com/user-attachments/assets/98303214-50b6-4c32-aec3-3736d1d1e1e3)
+i6: Double = 0.8288488508162422
+```
 
 
 ![image](https://github.com/user-attachments/assets/ee8b5385-c542-44e6-a49b-1f13d5bc1fa4)
 
-![image](https://github.com/user-attachments/assets/c3ebbd87-59e7-47d8-9732-5ea5586eb16d)
+```scala
+val i7: Double = integracion(x => 1 / (1 + Math.pow(x, 2)), 0, 1)
 
-![image](https://github.com/user-attachments/assets/543cccdb-e04d-4481-8390-050b1f34bb62)
-
-
+i7: Double = 0.7833333333333333
+```
 
 
 
@@ -92,52 +112,75 @@ val i1: Double = integracion(x => -Math.pow(x, 2) + 8 * x - 12, 3, 5)
 
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
-![image](https://github.com/user-attachments/assets/dab66af2-578a-4d2a-87be-989a8a0f1782)
+```scala
+def calError(valEsperado: Double, valObtenido: Double): Double = (valEsperado - valObtenido).abs
+
+```
 
 **Resultado**
 
 **Error de aproximación en la integral 1**
 
-![image](https://github.com/user-attachments/assets/c6639052-9bf8-4b0e-9724-f513e3712a7a)
+```scala
 
-![image](https://github.com/user-attachments/assets/8f6169b8-532a-4b79-be7a-b5535507905d)
+val resp: Double = calError(1.733, 1.733)
+resp: Double = 0.0
+
+```
 
 **Error de aproximación en la integral 2**
 
-![image](https://github.com/user-attachments/assets/5d15060a-35b8-4a6b-97d6-cb95a27d891e)
+```scala
 
-![image](https://github.com/user-attachments/assets/72e6038a-9e4b-4b6b-9ce4-8a10bb67fa3a)
+val resp2: Double = calError(8, 8)
+resp2: Double = 0.0
+
+```
 
 **Error de aproximación en la integral 3**
 
-![image](https://github.com/user-attachments/assets/a81acb4d-23ec-411e-9dd5-62d99754d7df)
+```scala
 
-![image](https://github.com/user-attachments/assets/327af5e3-31f9-4cde-a462-da228fefab1e)
+val resp3: Double = calError(3.333, 4.67)
+resp3: Double = 1.3369999999999997
+
+```
 
 **Error de aproximación en la integral 4**
 
-![image](https://github.com/user-attachments/assets/85d7aba5-a35e-4c22-869b-3c28752853d9)
+```scala
 
-![image](https://github.com/user-attachments/assets/a00e6e50-f029-4b1b-b258-677688242b37)
+val resp4: Double = calError(1.09861, 1.09999)
+resp4: Double = 0.0013799999999999368
+
+```
 
 **Error de aproximación en la integral 5**
 
-![image](https://github.com/user-attachments/assets/b915db55-59e7-4541-8101-602119138266)
+```scala
 
-![image](https://github.com/user-attachments/assets/4871dd48-55ad-4ab6-8cc9-a151bb6648d7)
+val resp5: Double = calError(1.71828, 1.71886)
+resp5: Double = 5.800000000000249E-4
+
+```
 
 **Error de aproximación en la integral 6**
 
-![image](https://github.com/user-attachments/assets/02124f6f-a893-4910-8d49-9fb061165599)
+```scala
 
-![image](https://github.com/user-attachments/assets/2176a4bc-cc4c-4e1e-9c58-683fc87868dd)
+val resp6: Double = calError(0.828427, 0.828848)
+resp6: Double = 4.210000000000047E-4
+
+```
 
 **Error de aproximación en la integral 7**
 
-![image](https://github.com/user-attachments/assets/d87bcc62-11ce-4687-bffc-f23ae582dcdd)
+```scala
 
-![image](https://github.com/user-attachments/assets/371cbe61-f9ae-40dd-97fe-1a5b6abd003c)
+val resp7: Double = calError(0.785398, 0.7833)
+resp7: Double = 0.0020980000000000443
 
+```
 
 
 
